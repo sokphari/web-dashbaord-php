@@ -1,6 +1,6 @@
 <?php
     // include("./components/form.php");
-    include("./auth/database.php");
+    include("database.php");
     include("./components/header.php");
     include("./components/benner.php");
     include("./components/main.php");
