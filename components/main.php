@@ -55,7 +55,7 @@
         </div>
          <!-- card for image 4 -->
         <div class="container d-flex mt-4 px-0">
-            <div class="p-2 w-100 fs-3 fw-bolder text">Sip in style , stay Dry🍺☔</div>
+            <div class="p-2 w-100 fs-3 fw-bolder text">Serve Looks Pchoum Ben 🔥</div>
             <div class="p-2 flex-shrink-1"></div>
         </div>
         <div class="container mb-3">

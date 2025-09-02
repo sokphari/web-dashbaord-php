@@ -1,8 +1,7 @@
 <?php
-session_start();
+    session_start();
  include("database.php");
-// check if admin not login
-if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== true) {
+    if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== true) {
     header("Location: login.php");
     exit();
 }
